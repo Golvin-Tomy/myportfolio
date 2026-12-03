@@ -86,7 +86,7 @@ const Hero = () => {
             {/* LOCATION */}
             <div className="flex items-center gap-2 text-gray-700 dark:text-gray-300 mb-6 text-lg sm:text-xl">
               <FaMapMarkerAlt className="text-[#0A66C2] dark:text-cyan-400  text-2xl" />
-              <span>Chennai, India</span>
+              <span>Kochi, India</span>
             </div>
 
             {/* BUTTONS */}
